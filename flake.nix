@@ -42,8 +42,8 @@
         nativeBuildInputs = with pkgs; 
           lib.optionals stdenv.isLinux [ autoPatchelfHook ];
         
-        buildInputs = with pkgs; 
-          lib.optionals stdenv.isLinux [ stdenv.cc.cc.lib ];
+        buildInputs = with pkgs;
+          lib.optionals stdenv.isLinux [ stdenv.cc.cc.lib zlib ];
         
         unpackPhase = ''
           tar -xzf $src
